@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: social-auto-publisher-relay
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: FB_APP_ID
+        sync: false
+      - key: FB_APP_SECRET
+        sync: false
+      - key: LINKEDIN_CLIENT_ID
+        sync: false
+      - key: LINKEDIN_CLIENT_SECRET
+        sync: false
+      - key: RELAY_SERVER_URL
+        sync: false
+      - key: MASTER_KEY
+        sync: false
+      - key: PORT
+        value: 3000
+    disk:
+      name: relay-data
+      mountPath: /app/data
+      sizeGB: 1

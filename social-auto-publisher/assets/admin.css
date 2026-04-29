@@ -1,0 +1,116 @@
+/* Social Auto Publisher – Admin Styles */
+
+.sap-wrap {
+    max-width: 900px;
+}
+
+.sap-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px 24px;
+    margin-top: 16px;
+}
+
+.sap-card h2 {
+    margin-top: 0;
+    font-size: 1.1em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* ── Status dots & badges ───────────────────────────────────────────────── */
+.sap-status {
+    display: inline-block;
+    margin-left: 10px;
+    vertical-align: middle;
+    font-size: 13px;
+}
+
+.sap-status.success { color: #46b450; }
+.sap-status.error   { color: #dc3232; }
+
+.sap-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+.sap-dot--green  { background: #46b450; }
+.sap-dot--red    { background: #dc3232; }
+.sap-dot--yellow { background: #ffb900; }
+
+.sap-connected-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.sap-avatar {
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+}
+
+/* ── Logs table ─────────────────────────────────────────────────────────── */
+.sap-logs-filter {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.sap-logs-table .status-success { color: #46b450; font-weight: 600; }
+.sap-logs-table .status-error   { color: #dc3232; font-weight: 600; }
+
+.sap-platform-icon {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    color: #fff;
+}
+.sap-platform-icon.facebook  { background: #1877f2; }
+.sap-platform-icon.instagram { background: #e1306c; }
+.sap-platform-icon.linkedin  { background: #0077b5; }
+
+/* ── Pagination ─────────────────────────────────────────────────────────── */
+#sap-logs-pagination {
+    margin-top: 8px;
+}
+#sap-logs-pagination .page-numbers {
+    display: inline-flex;
+    gap: 4px;
+}
+#sap-logs-pagination a,
+#sap-logs-pagination span {
+    padding: 4px 10px;
+    border: 1px solid #c3c4c7;
+    border-radius: 3px;
+    text-decoration: none;
+    cursor: pointer;
+    color: #2271b1;
+}
+#sap-logs-pagination .current {
+    background: #2271b1;
+    color: #fff;
+    border-color: #2271b1;
+}
+
+/* ── Connect button spinner ──────────────────────────────────────────────── */
+.sap-connecting {
+    opacity: 0.7;
+    pointer-events: none;
+}
